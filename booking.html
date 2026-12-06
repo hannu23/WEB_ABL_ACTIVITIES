@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Travel Booking Website</title>
+ <style>
+    body {
+   margin: 0;
+   font-family: Arial, sans-serif;
+   background-color: #eeeeee;
+        }
+        header {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background-color: #00509d;
+            padding: 15px;
+            text-align: center;
+        }
+        .home {
+            background-color: #cce5ff;
+            text-align: center;
+            padding: 35px 20px;
+        }
+        .box {
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #cccccc;
+            border-radius: 10px;
+        }
+        h2 {
+            color: #003366;
+        }
+        .booking-form {
+            max-width: 600px;
+            margin: auto;
+        }
+        input, select {
+            width: 90%;
+            padding: 12px;
+            margin: 10px;
+            border: 1px solid #aaaaaa;
+            border-radius: 5px;
+        }
+        .services {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .service {
+            background-color: #f2f8ff;
+            width: 220px;
+            margin: 10px;
+            padding: 20px;
+            border: 1px solid #00509d;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+        table {
+            width: 100%;
+ 
+        }
+
+        th, td {
+            border: 1px solid #aaaaaa;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #003366;
+            color: white;
+        }
+
+        .seats {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 20px;
+        }
+
+        .seat {
+            width: 55px;
+            padding: 12px 0;
+            background-color: #d4edda;
+            color: black;
+            border: 1px solid green;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .booked {
+            background-color: #ffcccc;
+            border-color: red;
+            cursor: not-allowed;
+        }
+        .service {
+                width: 80%;
+            }
+
+            .box {
+                margin: 10px;
+                padding: 12px;
+            }
+
+            th, td {
+                padding: 7px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+       <header>
+        <h1>🚆 TRAVEL BOOKING</h1>
+        <p>Your Journey, Our Responsibility!</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#booking">Book Tickets</a>
+        <a href="#services">Services</a>
+        <a href="#seats">Seats</a>
+        <a href="#fares">Fares</a>
+    </nav>
+
+    
+    <div class="home" id="home">
+        <h1>EXPLORE THE WORLD</h1>
+        <p>Book your bus and train tickets easily.</p>
+        <p>Travel Safely. Travel Comfortably.</p>
+        <a href="#booking">Start Booking</a>
+    </div>
+
+
+    <div class="box" id="booking">
+        <h2>Ticket Booking Form</h2>
+            <input type="text" value="Enter Source City" required>
+            <br>
+
+            <input type="text" value="Enter Destination City" required>
+            <br>
+
+            <label>=Travel Date:</label>
+            <br>
+            <input type="date" id="date" required>
+            <br>
+
+            <label>Choose Transport:</label>
+            <br>
+            <select id="type" required>
+                <option value="">Select Transport</option>
+                <option>Bus</option>
+                <option>Train</option>
+            </select>
+            <br>
+
+            <input type="number" value="Number of Passengers"
+                   min="1" max="6" required>
+            <br>
+
+            <input type="text" value="Passenger Name" required>
+            <br>
+
+            <input type="number"value="Passenger Age"
+                   min="1" max="120" required>
+            <br>
+
+            <button type="submit">Search Tickets</button>
+        </form>
+    </div>
+
+    <div class="box" id="services">
+        <h2>Available Services</h2>
+            <div class="service">
+                <h3>🚌 Bus Booking</h3>
+                <p>AC and Non-AC buses</p>
+                <p>Comfortable road journeys</p>
+            </div>
+
+            <div class="service">
+                <h3>🚆 Train Booking</h3>
+                <p>Sleeper and AC classes</p>
+                <p>Convenient rail journeys</p>
+            </div>
+
+        </div>
+    </div>
+    <div class="box" id="fares">
+        <h2>Available Services and Fares</h2>
+
+        <table>
+     <tr> 
+  <th>Service</th>
+  <th>Departure</th>
+  <th>Arrival</th>
+  <th>Fare</th>
+      </tr>
+
+     <tr>
+    <td>Express Bus</td>
+   <td>8:00 AM</td>
+     <td>12:00 PM</td>
+     <td>₹500</td>
+   </tr>
+
+      <tr>
+ <td>AC Bus</td>
+  <td>10:00 AM</td>
+  <td>2:00 PM</td>
+  <td>₹800</td>
+    </tr>
+   <tr>
+       <td>Express Train</td>
+     <td>7:00 AM</td>
+   <td>1:00 PM</td>
+   <td>₹350</td>
+   </tr>
+  <tr>
+  <td>AC Train</td>
+     <td>9:00 AM</td>
+   <td>3:00 PM</td>
+ <td>₹900</td>
+      </tr>
+    </table>
+    </div>
+    <div class="box" id="seats">
+        <h2>Select Your Seat</h2>
+        <p>Green = Available | Red = Booked</p>
+   <div class="seats">
+     <button type="button" class="seat">A1</button>
+   <button type="button" class="seat">A2</button>
+    <button type="button" class="seat booked" disabled>A3</button>
+      <button type="button" class="seat">A4</button>
+       <button type="button" class="seat">B1</button>
+      <button type="button" class="seat booked" disabled>B2</button>
+       <button type="button" class="seat">B3</button>
+         <button type="button" class="seat">B4</button>
+    </div>
+
+        <p>Seat selection is for demonstration only.</p>
+    </div>
+ <div class="box 
+<h2>Passenger Information</h2>
+   <table>
+      <tr>
+    <th>Passenger</th>
+      <th>Transport</th>
+     <th>Fare</th>
+  </tr>
+   <tr>
+         <td>Passenger 1</td>
+       <td>Bus</td>
+     <td>₹500</td>
+      </tr>
+     <tr>
+      <td>Passenger 2</td>
+      <td>Train</td>
+      <td>₹350</td>
+    </tr>
+    </table>
+   </div>
+</body>
+</html>
+```
